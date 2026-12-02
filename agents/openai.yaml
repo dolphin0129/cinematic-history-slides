@@ -1,0 +1,4 @@
+interface:
+  display_name: "山河入画 · 历史纪录片演示"
+  short_description: "从鎏金光影、古铜地形到数字分合与镂空片尾，制作可放映的历史 PPT"
+  default_prompt: "用 $cinematic-history-slides 做这份历史 PPT。先试鎏金封面、投影可读的证据页和一次数字入场到正文的完整放映。"
